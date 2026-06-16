@@ -1,0 +1,183 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>QtChat: QtChat</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">QtChat
+   </div>
+   <div id="projectbrief">Клиент-серверный чат на Qt</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('index.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">QtChat </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
+<p>QtChat - клиент-серверное приложение для обмена сообщениями, написанное на C++20 и Qt 6. Клиент использует Qt Widgets и позволяет зарегистрироваться, войти в систему, открыть личный чат и отправлять сообщения. Сервер принимает TCP-запросы в формате JSON, работает с пользователями и сообщениями через PostgreSQL и возвращает клиентам JSON-ответы.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
+Возможности</h1>
+<ul>
+<li>Регистрация и вход пользователей.</li>
+<li>Хеширование паролей с индивидуальной солью.</li>
+<li>Личные чаты между двумя зарегистрированными пользователями.</li>
+<li>Отправка и получение сообщений.</li>
+<li>Периодический опрос новых сообщений на клиенте.</li>
+<li>Общий модуль валидации данных, покрытый автоматическими тестами.</li>
+<li>Mock-тесты серверной логики через интерфейс <span class="tt"><a class="el" href="class_i_database.html" title="Интерфейс доступа к данным чата.">IDatabase</a></span>.</li>
+<li>Сборка через CMake для клиента, сервера, общей библиотеки и тестов.</li>
+<li>HTML-документация API через Doxygen.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+Требования</h1>
+<ul>
+<li>CMake 3.16 или новее.</li>
+<li>Компилятор с поддержкой C++20.</li>
+<li>Qt 6 с модулями <span class="tt">Core</span>, <span class="tt">Widgets</span>, <span class="tt">Network</span>, <span class="tt">Sql</span> и <span class="tt">Test</span>.</li>
+<li>PostgreSQL для хранения пользователей, чатов и сообщений.</li>
+<li>Doxygen для генерации HTML-документации.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Сборка</h1>
+<p>Сконфигурируйте проект:</p>
+<div class="fragment"><div class="line">cmake -S . -B cmake-build-debug -DCMAKE_PREFIX_PATH=C:/Qt/6.11.1/mingw_64</div>
+</div><!-- fragment --><p>Соберите все цели:</p>
+<div class="fragment"><div class="line">cmake --build cmake-build-debug</div>
+</div><!-- fragment --><p>Запустите тесты из каталога сборки:</p>
+<div class="fragment"><div class="line">ctest --test-dir cmake-build-debug --output-on-failure</div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Настройка базы данных</h1>
+<p>Создайте базу данных и пользователя PostgreSQL, затем примените схему:</p>
+<div class="fragment"><div class="line"><span class="keyword">CREATE</span> DATABASE qt_chat;</div>
+<div class="line"><span class="keyword">CREATE</span> <span class="keyword">USER</span> qt_chat_user <span class="keyword">WITH</span> PASSWORD <span class="stringliteral">&#39;your_password&#39;</span>;</div>
+<div class="line"><span class="keyword">GRANT</span> <span class="keyword">ALL</span> PRIVILEGES <span class="keyword">ON</span> DATABASE qt_chat <span class="keyword">TO</span> qt_chat_user;</div>
+</div><!-- fragment --><p>После этого примените файл <span class="tt">db/schema.sql</span> через удобный вам клиент PostgreSQL.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Запуск сервера</h1>
+<p>Все сетевые параметры и параметры базы данных задаются при запуске:</p>
+<div class="fragment"><div class="line">QtChatServer.exe --listen-port 5555 --db-host 127.0.0.1 --db-port 5432 --db-name qt_chat --db-user qt_chat_user --db-password your_password</div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Запуск клиента</h1>
+<p>Запустите клиент и укажите адрес сервера:</p>
+<div class="fragment"><div class="line">QtChatClient.exe --host 127.0.0.1 --port 5555</div>
+</div><!-- fragment --><p>Основной сценарий работы:</p>
+<ol type="1">
+<li>Введите имя пользователя, пароль и имя собеседника.</li>
+<li>Нажмите <span class="tt">Зарегистрироваться</span>, если пользователь ещё не создан.</li>
+<li>Нажмите <span class="tt">Войти</span>.</li>
+<li>В открывшемся окне чата отправляйте сообщения.</li>
+</ol>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+Общий модуль правил</h1>
+<p>Модуль <span class="tt"><a class="el" href="namespace_chat_rules.html">ChatRules</a></span> содержит функции проверки данных и может использоваться отдельно от интерфейса и сервера:</p>
+<div class="fragment"><div class="line"><span class="keyword">const</span> QString username = <a class="code hl_function" href="namespace_chat_rules.html#a5982c1037eb1bbfabbb9a8a8b12be483">ChatRules::requireValidUsername</a>(<span class="stringliteral">&quot;alice_01&quot;</span>);</div>
+<div class="line"><a class="code hl_function" href="namespace_chat_rules.html#ab637146428fcf102a1bc818e8c8f88dd">ChatRules::requireValidPassword</a>(<span class="stringliteral">&quot;secret1&quot;</span>);</div>
+<div class="line"><span class="keyword">const</span> QString message = <a class="code hl_function" href="namespace_chat_rules.html#ac75371990c896c883dc63581b1ed57c2">ChatRules::requireValidMessageText</a>(<span class="stringliteral">&quot; Привет, QtChat &quot;</span>);</div>
+<div class="ttc" id="anamespace_chat_rules_html_a5982c1037eb1bbfabbb9a8a8b12be483"><div class="ttname"><a href="namespace_chat_rules.html#a5982c1037eb1bbfabbb9a8a8b12be483">ChatRules::requireValidUsername</a></div><div class="ttdeci">QString requireValidUsername(const QString &amp;username)</div><div class="ttdef"><b>Определения</b> ChatRules.cpp:33</div></div>
+<div class="ttc" id="anamespace_chat_rules_html_ab637146428fcf102a1bc818e8c8f88dd"><div class="ttname"><a href="namespace_chat_rules.html#ab637146428fcf102a1bc818e8c8f88dd">ChatRules::requireValidPassword</a></div><div class="ttdeci">void requireValidPassword(const QString &amp;password)</div><div class="ttdef"><b>Определения</b> ChatRules.cpp:47</div></div>
+<div class="ttc" id="anamespace_chat_rules_html_ac75371990c896c883dc63581b1ed57c2"><div class="ttname"><a href="namespace_chat_rules.html#ac75371990c896c883dc63581b1ed57c2">ChatRules::requireValidMessageText</a></div><div class="ttdeci">QString requireValidMessageText(const QString &amp;text)</div><div class="ttdef"><b>Определения</b> ChatRules.cpp:60</div></div>
+</div><!-- fragment --><p>Если данные некорректны, функции выбрасывают <span class="tt">std::invalid_argument</span>. Вызывающий код перехватывает исключение и показывает сообщение пользователю или возвращает его в JSON-ответе сервера.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+Тестирование</h1>
+<p>В проекте есть два набора тестов:</p>
+<ul>
+<li><span class="tt">QtChatRulesTests</span> проверяет правила валидации имён пользователей, паролей и сообщений.</li>
+<li><span class="tt">QtClientConnectionTests</span> проверяет серверную обработку JSON-запросов через mock-реализацию <span class="tt"><a class="el" href="class_i_database.html" title="Интерфейс доступа к данным чата.">IDatabase</a></span>, без подключения к настоящей PostgreSQL.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
+Документация</h1>
+<p>Исходный код содержит комментарии в формате Doxygen. Сгенерировать HTML-документацию можно командой:</p>
+<div class="fragment"><div class="line">doxygen Doxyfile</div>
+</div><!-- fragment --><p>Готовая HTML-документация находится в <span class="tt">docs/html/index.html</span>. </p>
+</div></div><!-- PageDoc -->
+<a href="doxygen_crawl.html"></a>
+</div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

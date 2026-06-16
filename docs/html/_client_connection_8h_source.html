@@ -1,0 +1,178 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>QtChat: Исходный файл server/ClientConnection.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">QtChat
+   </div>
+   <div id="projectbrief">Клиент-серверный чат на Qt</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_client_connection_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">ClientConnection.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_client_connection_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;QHash&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;QJsonObject&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QObject&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QTcpSocket&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;optional&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">class </span><a class="code hl_class" href="class_i_database.html">IDatabase</a>;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="class_client_connection.html">   18</a></span><span class="keyword">class </span><a class="code hl_function" href="class_client_connection.html#a3ff29760da3b86a6409d80beaad9f32c">ClientConnection</a> : <span class="keyword">public</span> QObject {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    Q_OBJECT</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>  <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_client_connection.html#a3ff29760da3b86a6409d80beaad9f32c">ClientConnection</a>(<a class="code hl_class" href="class_i_database.html">IDatabase</a>* db, QObject* parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_client_connection.html#a6e5abfb4e735fba240297dccda203dba">setSocketDescriptor</a>(qintptr descriptor);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  signals:</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="class_client_connection.html#aac629004a4f794bc5ddc10e80b29da50">   35</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_client_connection.html#aac629004a4f794bc5ddc10e80b29da50">disconnected</a>(<a class="code hl_function" href="class_client_connection.html#a3ff29760da3b86a6409d80beaad9f32c">ClientConnection</a>* connection);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  <span class="keyword">private</span> slots:</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_client_connection.html#afc7feb30f0ee354ee3fe3ea6ac5a50e3">onReadyRead</a>();</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_client_connection.html#a3192abaa857e793359f875d877f4c9c9">onDisconnected</a>();</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="class_client_connection.html#a66d32d6e0afd61146553679d3c3554df">   49</a></span>    QTcpSocket <a class="code hl_variable" href="class_client_connection.html#a66d32d6e0afd61146553679d3c3554df">m_socket</a>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="class_client_connection.html#a878701f32e8f62998131fd530c7a635a">   50</a></span>    <a class="code hl_class" href="class_i_database.html">IDatabase</a>* <a class="code hl_variable" href="class_client_connection.html#a878701f32e8f62998131fd530c7a635a">m_db</a>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="class_client_connection.html#a408f23ba5ceeed4813719f41a82a7ba6">   51</a></span>    QByteArray <a class="code hl_variable" href="class_client_connection.html#a408f23ba5ceeed4813719f41a82a7ba6">m_buffer</a>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="class_client_connection.html#a99649fedf814d7be3cb247ff1fd10bcc">   53</a></span>    <span class="keyword">static</span> QHash&lt;QString, int&gt; <a class="code hl_variable" href="class_client_connection.html#a99649fedf814d7be3cb247ff1fd10bcc">s_tokens</a>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_client_connection.html#a97ac308854cdc44d5378504dc87e280d">processLine</a>(<span class="keyword">const</span> QByteArray&amp; line);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_client_connection.html#af0aa0d9e956752137b18c16d5668c161">sendJson</a>(<span class="keyword">const</span> QJsonObject&amp; obj);</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    QString <a class="code hl_function" href="class_client_connection.html#a9d5f753ea3528314145f1cf4a78216b6">createToken</a>(<span class="keywordtype">int</span> userId) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    std::optional&lt;int&gt; <a class="code hl_function" href="class_client_connection.html#af1bfea8b9ba1e2a99cceb0f5071b5f4e">userIdByToken</a>(<span class="keyword">const</span> QString&amp; token) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span></div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_client_connection.html#a7ebea22d4d965ca1aea57da50c1399b5">handleRegister</a>(<span class="keyword">const</span> QJsonObject&amp; obj);</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_client_connection.html#a01c30ca5b095384bb830e7a9f5367d67">handleLogin</a>(<span class="keyword">const</span> QJsonObject&amp; obj);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_client_connection.html#a76703c4a9e2c347e9ed4ad6c9ba8d1d4">handleOpenChat</a>(<span class="keyword">const</span> QJsonObject&amp; obj);</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_client_connection.html#ab3046c80d521eb1513ffd08f1073c325">handleSendMessage</a>(<span class="keyword">const</span> QJsonObject&amp; obj);</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_client_connection.html#a11555bccf744e5f2f714e158bec8a00f">handleGetMessages</a>(<span class="keyword">const</span> QJsonObject&amp; obj);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>};</div>
+</div>
+<div class="ttc" id="aclass_client_connection_html_a01c30ca5b095384bb830e7a9f5367d67"><div class="ttname"><a href="class_client_connection.html#a01c30ca5b095384bb830e7a9f5367d67">ClientConnection::handleLogin</a></div><div class="ttdeci">void handleLogin(const QJsonObject &amp;obj)</div><div class="ttdoc">Обрабатывает команду входа пользователя.</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:106</div></div>
+<div class="ttc" id="aclass_client_connection_html_a11555bccf744e5f2f714e158bec8a00f"><div class="ttname"><a href="class_client_connection.html#a11555bccf744e5f2f714e158bec8a00f">ClientConnection::handleGetMessages</a></div><div class="ttdeci">void handleGetMessages(const QJsonObject &amp;obj)</div><div class="ttdoc">Обрабатывает команду получения сообщений.</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:198</div></div>
+<div class="ttc" id="aclass_client_connection_html_a3192abaa857e793359f875d877f4c9c9"><div class="ttname"><a href="class_client_connection.html#a3192abaa857e793359f875d877f4c9c9">ClientConnection::onDisconnected</a></div><div class="ttdeci">void onDisconnected()</div><div class="ttdoc">Удаляет объект подключения после отключения клиента.</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:34</div></div>
+<div class="ttc" id="aclass_client_connection_html_a3ff29760da3b86a6409d80beaad9f32c"><div class="ttname"><a href="class_client_connection.html#a3ff29760da3b86a6409d80beaad9f32c">ClientConnection::ClientConnection</a></div><div class="ttdeci">ClientConnection(IDatabase *db, QObject *parent=nullptr)</div><div class="ttdoc">Создаёт обработчик клиентского подключения.</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:11</div></div>
+<div class="ttc" id="aclass_client_connection_html_a408f23ba5ceeed4813719f41a82a7ba6"><div class="ttname"><a href="class_client_connection.html#a408f23ba5ceeed4813719f41a82a7ba6">ClientConnection::m_buffer</a></div><div class="ttdeci">QByteArray m_buffer</div><div class="ttdef"><b>Определения</b> ClientConnection.h:51</div></div>
+<div class="ttc" id="aclass_client_connection_html_a66d32d6e0afd61146553679d3c3554df"><div class="ttname"><a href="class_client_connection.html#a66d32d6e0afd61146553679d3c3554df">ClientConnection::m_socket</a></div><div class="ttdeci">QTcpSocket m_socket</div><div class="ttdef"><b>Определения</b> ClientConnection.h:49</div></div>
+<div class="ttc" id="aclass_client_connection_html_a6e5abfb4e735fba240297dccda203dba"><div class="ttname"><a href="class_client_connection.html#a6e5abfb4e735fba240297dccda203dba">ClientConnection::setSocketDescriptor</a></div><div class="ttdeci">void setSocketDescriptor(qintptr descriptor)</div><div class="ttdoc">Привязывает объект к уже принятому сокету.</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:16</div></div>
+<div class="ttc" id="aclass_client_connection_html_a76703c4a9e2c347e9ed4ad6c9ba8d1d4"><div class="ttname"><a href="class_client_connection.html#a76703c4a9e2c347e9ed4ad6c9ba8d1d4">ClientConnection::handleOpenChat</a></div><div class="ttdeci">void handleOpenChat(const QJsonObject &amp;obj)</div><div class="ttdoc">Обрабатывает команду открытия личного чата.</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:134</div></div>
+<div class="ttc" id="aclass_client_connection_html_a7ebea22d4d965ca1aea57da50c1399b5"><div class="ttname"><a href="class_client_connection.html#a7ebea22d4d965ca1aea57da50c1399b5">ClientConnection::handleRegister</a></div><div class="ttdeci">void handleRegister(const QJsonObject &amp;obj)</div><div class="ttdoc">Обрабатывает команду регистрации пользователя.</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:86</div></div>
+<div class="ttc" id="aclass_client_connection_html_a878701f32e8f62998131fd530c7a635a"><div class="ttname"><a href="class_client_connection.html#a878701f32e8f62998131fd530c7a635a">ClientConnection::m_db</a></div><div class="ttdeci">IDatabase * m_db</div><div class="ttdef"><b>Определения</b> ClientConnection.h:50</div></div>
+<div class="ttc" id="aclass_client_connection_html_a97ac308854cdc44d5378504dc87e280d"><div class="ttname"><a href="class_client_connection.html#a97ac308854cdc44d5378504dc87e280d">ClientConnection::processLine</a></div><div class="ttdeci">void processLine(const QByteArray &amp;line)</div><div class="ttdoc">Разбирает одну JSON-команду клиента и выбирает нужный обработчик.</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:38</div></div>
+<div class="ttc" id="aclass_client_connection_html_a99649fedf814d7be3cb247ff1fd10bcc"><div class="ttname"><a href="class_client_connection.html#a99649fedf814d7be3cb247ff1fd10bcc">ClientConnection::s_tokens</a></div><div class="ttdeci">static QHash&lt; QString, int &gt; s_tokens</div><div class="ttdef"><b>Определения</b> ClientConnection.h:53</div></div>
+<div class="ttc" id="aclass_client_connection_html_a9d5f753ea3528314145f1cf4a78216b6"><div class="ttname"><a href="class_client_connection.html#a9d5f753ea3528314145f1cf4a78216b6">ClientConnection::createToken</a></div><div class="ttdeci">QString createToken(int userId) const</div><div class="ttdoc">Создаёт авторизационный токен и связывает его с пользователем.</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:72</div></div>
+<div class="ttc" id="aclass_client_connection_html_aac629004a4f794bc5ddc10e80b29da50"><div class="ttname"><a href="class_client_connection.html#aac629004a4f794bc5ddc10e80b29da50">ClientConnection::disconnected</a></div><div class="ttdeci">void disconnected(ClientConnection *connection)</div></div>
+<div class="ttc" id="aclass_client_connection_html_ab3046c80d521eb1513ffd08f1073c325"><div class="ttname"><a href="class_client_connection.html#ab3046c80d521eb1513ffd08f1073c325">ClientConnection::handleSendMessage</a></div><div class="ttdeci">void handleSendMessage(const QJsonObject &amp;obj)</div><div class="ttdoc">Обрабатывает команду отправки сообщения.</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:171</div></div>
+<div class="ttc" id="aclass_client_connection_html_af0aa0d9e956752137b18c16d5668c161"><div class="ttname"><a href="class_client_connection.html#af0aa0d9e956752137b18c16d5668c161">ClientConnection::sendJson</a></div><div class="ttdeci">void sendJson(const QJsonObject &amp;obj)</div><div class="ttdoc">Отправляет клиенту JSON-ответ с завершающим переводом строки.</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:65</div></div>
+<div class="ttc" id="aclass_client_connection_html_af1bfea8b9ba1e2a99cceb0f5071b5f4e"><div class="ttname"><a href="class_client_connection.html#af1bfea8b9ba1e2a99cceb0f5071b5f4e">ClientConnection::userIdByToken</a></div><div class="ttdeci">std::optional&lt; int &gt; userIdByToken(const QString &amp;token) const</div><div class="ttdoc">Возвращает пользователя, связанного с токеном.</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:78</div></div>
+<div class="ttc" id="aclass_client_connection_html_afc7feb30f0ee354ee3fe3ea6ac5a50e3"><div class="ttname"><a href="class_client_connection.html#afc7feb30f0ee354ee3fe3ea6ac5a50e3">ClientConnection::onReadyRead</a></div><div class="ttdeci">void onReadyRead()</div><div class="ttdoc">Читает строки JSON из сокета и передаёт их в processLine().</div><div class="ttdef"><b>Определения</b> ClientConnection.cpp:20</div></div>
+<div class="ttc" id="aclass_i_database_html"><div class="ttname"><a href="class_i_database.html">IDatabase</a></div><div class="ttdoc">Интерфейс доступа к данным чата.</div><div class="ttdef"><b>Определения</b> IDatabase.h:15</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_41e1742e44e2de38b3bc91f993fed282.html">server</a></li><li class="navelem"><a href="_client_connection_8h.html">ClientConnection.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,446 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>QtChat: Класс IDatabase</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">QtChat
+   </div>
+   <div id="projectbrief">Клиент-серверный чат на Qt</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_i_database.html','','class_i_database-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс IDatabase<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Интерфейс доступа к данным чата.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_i_database_8h_source.html">IDatabase.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:IDatabase:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_i_database.png" usemap="#IDatabase_map" alt=""/>
+  <map id="IDatabase_map" name="IDatabase_map">
+<area href="class_database.html" title="Реальная PostgreSQL-реализация хранилища чата." alt="Database" shape="rect" coords="0,56,68,80"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a6535769342a3ea52b1f95f1cdfe2ff54" id="r_a6535769342a3ea52b1f95f1cdfe2ff54"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6535769342a3ea52b1f95f1cdfe2ff54">~IDatabase</a> ()=default</td></tr>
+<tr class="memdesc:a6535769342a3ea52b1f95f1cdfe2ff54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Виртуальный деструктор для корректного удаления реализаций через интерфейс.  <br /></td></tr>
+<tr class="memitem:a1135b0aad11c01607267a09c26c40adc" id="r_a1135b0aad11c01607267a09c26c40adc"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1135b0aad11c01607267a09c26c40adc">registerUser</a> (const QString &amp;username, const QString &amp;password)=0</td></tr>
+<tr class="memdesc:a1135b0aad11c01607267a09c26c40adc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Регистрирует нового пользователя.  <br /></td></tr>
+<tr class="memitem:afcaa6aff91a1201a371271790f85777e" id="r_afcaa6aff91a1201a371271790f85777e"><td class="memItemLeft" align="right" valign="top">virtual std::optional&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afcaa6aff91a1201a371271790f85777e">loginUser</a> (const QString &amp;username, const QString &amp;password)=0</td></tr>
+<tr class="memdesc:afcaa6aff91a1201a371271790f85777e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет логин и пароль пользователя.  <br /></td></tr>
+<tr class="memitem:a89eaa43cadcfda91ab0e467c78df1c36" id="r_a89eaa43cadcfda91ab0e467c78df1c36"><td class="memItemLeft" align="right" valign="top">virtual std::optional&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89eaa43cadcfda91ab0e467c78df1c36">findUserId</a> (const QString &amp;username)=0</td></tr>
+<tr class="memdesc:a89eaa43cadcfda91ab0e467c78df1c36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ищет пользователя по имени.  <br /></td></tr>
+<tr class="memitem:ab30d5258bb2570e3db26e783af32f6fe" id="r_ab30d5258bb2570e3db26e783af32f6fe"><td class="memItemLeft" align="right" valign="top">virtual QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab30d5258bb2570e3db26e783af32f6fe">usernameById</a> (int userId)=0</td></tr>
+<tr class="memdesc:ab30d5258bb2570e3db26e783af32f6fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает имя пользователя по его идентификатору.  <br /></td></tr>
+<tr class="memitem:a261713e67502fdeef9adcb67cf1e111c" id="r_a261713e67502fdeef9adcb67cf1e111c"><td class="memItemLeft" align="right" valign="top">virtual std::optional&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a261713e67502fdeef9adcb67cf1e111c">getOrCreateChat</a> (int userA, int userB)=0</td></tr>
+<tr class="memdesc:a261713e67502fdeef9adcb67cf1e111c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает существующий личный чат или создаёт новый.  <br /></td></tr>
+<tr class="memitem:a68f0cd21d411b7bf547662daac23a9f2" id="r_a68f0cd21d411b7bf547662daac23a9f2"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68f0cd21d411b7bf547662daac23a9f2">saveMessage</a> (int chatId, int senderId, const QString &amp;text)=0</td></tr>
+<tr class="memdesc:a68f0cd21d411b7bf547662daac23a9f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохраняет сообщение в чате.  <br /></td></tr>
+<tr class="memitem:aaee07b136312c2a37c10c61dd16d8f25" id="r_aaee07b136312c2a37c10c61dd16d8f25"><td class="memItemLeft" align="right" valign="top">virtual QJsonArray&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaee07b136312c2a37c10c61dd16d8f25">getMessages</a> (int chatId, int afterId)=0</td></tr>
+<tr class="memdesc:aaee07b136312c2a37c10c61dd16d8f25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает сообщения чата с идентификатором больше afterId.  <br /></td></tr>
+<tr class="memitem:ad0a85a106c7f5d8ad63df00e360740b4" id="r_ad0a85a106c7f5d8ad63df00e360740b4"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0a85a106c7f5d8ad63df00e360740b4">userInChat</a> (int userId, int chatId)=0</td></tr>
+<tr class="memdesc:ad0a85a106c7f5d8ad63df00e360740b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, состоит ли пользователь в указанном чате.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Интерфейс доступа к данным чата. </p>
+<p>Используется серверной логикой для работы с пользователями, чатами и сообщениями. Благодаря этому интерфейсу обработчики запросов можно тестировать с mock-реализацией без подключения к настоящей PostgreSQL. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a6535769342a3ea52b1f95f1cdfe2ff54" name="a6535769342a3ea52b1f95f1cdfe2ff54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6535769342a3ea52b1f95f1cdfe2ff54">&#9670;&#160;</a></span>~IDatabase()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual IDatabase::~IDatabase </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Виртуальный деструктор для корректного удаления реализаций через интерфейс. </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a89eaa43cadcfda91ab0e467c78df1c36" name="a89eaa43cadcfda91ab0e467c78df1c36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89eaa43cadcfda91ab0e467c78df1c36">&#9670;&#160;</a></span>findUserId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual std::optional&lt; int &gt; IDatabase::findUserId </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>username</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ищет пользователя по имени. </p>
+
+<p>Замещается в <a class="el" href="class_database.html#aca6a31132aa2f3983835f48a5019549b">Database</a>.</p>
+
+</div>
+</div>
+<a id="aaee07b136312c2a37c10c61dd16d8f25" name="aaee07b136312c2a37c10c61dd16d8f25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaee07b136312c2a37c10c61dd16d8f25">&#9670;&#160;</a></span>getMessages()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual QJsonArray IDatabase::getMessages </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>chatId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>afterId</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает сообщения чата с идентификатором больше afterId. </p>
+
+<p>Замещается в <a class="el" href="class_database.html#ac1a2c925eaf634d82ce52be282a73715">Database</a>.</p>
+
+</div>
+</div>
+<a id="a261713e67502fdeef9adcb67cf1e111c" name="a261713e67502fdeef9adcb67cf1e111c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a261713e67502fdeef9adcb67cf1e111c">&#9670;&#160;</a></span>getOrCreateChat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual std::optional&lt; int &gt; IDatabase::getOrCreateChat </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>userA</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>userB</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает существующий личный чат или создаёт новый. </p>
+
+<p>Замещается в <a class="el" href="class_database.html#a1b32d57371bf81034245fc77ffd45432">Database</a>.</p>
+
+</div>
+</div>
+<a id="afcaa6aff91a1201a371271790f85777e" name="afcaa6aff91a1201a371271790f85777e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcaa6aff91a1201a371271790f85777e">&#9670;&#160;</a></span>loginUser()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual std::optional&lt; int &gt; IDatabase::loginUser </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>username</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>password</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверяет логин и пароль пользователя. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Идентификатор пользователя или std::nullopt, если вход невозможен. </dd></dl>
+
+<p>Замещается в <a class="el" href="class_database.html#a294d9cb9aef453fdcfb887853b6c3b34">Database</a>.</p>
+
+</div>
+</div>
+<a id="a1135b0aad11c01607267a09c26c40adc" name="a1135b0aad11c01607267a09c26c40adc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1135b0aad11c01607267a09c26c40adc">&#9670;&#160;</a></span>registerUser()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IDatabase::registerUser </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>username</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>password</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Регистрирует нового пользователя. </p>
+
+<p>Замещается в <a class="el" href="class_database.html#a41988d95ecbd1347f1efcb9191e8e2a2">Database</a>.</p>
+
+</div>
+</div>
+<a id="a68f0cd21d411b7bf547662daac23a9f2" name="a68f0cd21d411b7bf547662daac23a9f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68f0cd21d411b7bf547662daac23a9f2">&#9670;&#160;</a></span>saveMessage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IDatabase::saveMessage </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>chatId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>senderId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>text</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сохраняет сообщение в чате. </p>
+
+<p>Замещается в <a class="el" href="class_database.html#aa7601ac46ec236e392213e40eeed68e5">Database</a>.</p>
+
+</div>
+</div>
+<a id="ad0a85a106c7f5d8ad63df00e360740b4" name="ad0a85a106c7f5d8ad63df00e360740b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0a85a106c7f5d8ad63df00e360740b4">&#9670;&#160;</a></span>userInChat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IDatabase::userInChat </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>userId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>chatId</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверяет, состоит ли пользователь в указанном чате. </p>
+
+<p>Замещается в <a class="el" href="class_database.html#a4591fa0e569c3efe160515a9bac27c8c">Database</a>.</p>
+
+</div>
+</div>
+<a id="ab30d5258bb2570e3db26e783af32f6fe" name="ab30d5258bb2570e3db26e783af32f6fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab30d5258bb2570e3db26e783af32f6fe">&#9670;&#160;</a></span>usernameById()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual QString IDatabase::usernameById </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>userId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает имя пользователя по его идентификатору. </p>
+
+<p>Замещается в <a class="el" href="class_database.html#a08ffbaef18cc4f6c5041ed7218c0b2f6">Database</a>.</p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов класса находятся в файле:<ul>
+<li>server/<a class="el" href="_i_database_8h_source.html">IDatabase.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_i_database.html">IDatabase</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

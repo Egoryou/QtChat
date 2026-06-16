@@ -1,0 +1,163 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>QtChat: Исходный файл server/Database.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">QtChat
+   </div>
+   <div id="projectbrief">Клиент-серверный чат на Qt</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_database_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Database.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_database_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;QJsonArray&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="_i_database_8h.html">IDatabase.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QObject&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QSqlDatabase&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;optional&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span></div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_database.html">   15</a></span><span class="keyword">class </span><a class="code hl_function" href="class_database.html#a25acd0ba8ce00ebc6b331568d81e4230">Database</a> : <span class="keyword">public</span> QObject, <span class="keyword">public</span> <a class="code hl_class" href="class_i_database.html">IDatabase</a> {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    Q_OBJECT</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>  <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_database.html#a25acd0ba8ce00ebc6b331568d81e4230">Database</a>(QObject* parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_database.html#a3cb77194b0295927baf809c9e2b780c3">connect</a>(<span class="keyword">const</span> QString&amp; host, <span class="keywordtype">int</span> port, <span class="keyword">const</span> QString&amp; dbName, <span class="keyword">const</span> QString&amp; user,</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>                 <span class="keyword">const</span> QString&amp; password);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_database.html#a41988d95ecbd1347f1efcb9191e8e2a2">registerUser</a>(<span class="keyword">const</span> QString&amp; username, <span class="keyword">const</span> QString&amp; password) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    std::optional&lt;int&gt; <a class="code hl_function" href="class_database.html#a294d9cb9aef453fdcfb887853b6c3b34">loginUser</a>(<span class="keyword">const</span> QString&amp; username, <span class="keyword">const</span> QString&amp; password) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    std::optional&lt;int&gt; <a class="code hl_function" href="class_database.html#aca6a31132aa2f3983835f48a5019549b">findUserId</a>(<span class="keyword">const</span> QString&amp; username) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    QString <a class="code hl_function" href="class_database.html#a08ffbaef18cc4f6c5041ed7218c0b2f6">usernameById</a>(<span class="keywordtype">int</span> userId) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    std::optional&lt;int&gt; <a class="code hl_function" href="class_database.html#a1b32d57371bf81034245fc77ffd45432">getOrCreateChat</a>(<span class="keywordtype">int</span> userA, <span class="keywordtype">int</span> userB) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_database.html#aa7601ac46ec236e392213e40eeed68e5">saveMessage</a>(<span class="keywordtype">int</span> chatId, <span class="keywordtype">int</span> senderId, <span class="keyword">const</span> QString&amp; text) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    QJsonArray <a class="code hl_function" href="class_database.html#ac1a2c925eaf634d82ce52be282a73715">getMessages</a>(<span class="keywordtype">int</span> chatId, <span class="keywordtype">int</span> afterId) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_database.html#a4591fa0e569c3efe160515a9bac27c8c">userInChat</a>(<span class="keywordtype">int</span> userId, <span class="keywordtype">int</span> chatId) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>  <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="class_database.html#a7357cbeca05937556f66e2fe2288bdb5">   72</a></span>    QSqlDatabase <a class="code hl_variable" href="class_database.html#a7357cbeca05937556f66e2fe2288bdb5">m_db</a>;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    QString <a class="code hl_function" href="class_database.html#abe0990e3e1fb29cafb317c9804b70a10">makeSalt</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    QString <a class="code hl_function" href="class_database.html#a14e4f2850e1cdd507cc19438bead4d8f">hashPassword</a>(<span class="keyword">const</span> QString&amp; password, <span class="keyword">const</span> QString&amp; salt) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>};</div>
+</div>
+<div class="ttc" id="a_i_database_8h_html"><div class="ttname"><a href="_i_database_8h.html">IDatabase.h</a></div></div>
+<div class="ttc" id="aclass_database_html_a08ffbaef18cc4f6c5041ed7218c0b2f6"><div class="ttname"><a href="class_database.html#a08ffbaef18cc4f6c5041ed7218c0b2f6">Database::usernameById</a></div><div class="ttdeci">QString usernameById(int userId) override</div><div class="ttdoc">Возвращает имя пользователя по идентификатору.</div><div class="ttdef"><b>Определения</b> Database.cpp:112</div></div>
+<div class="ttc" id="aclass_database_html_a14e4f2850e1cdd507cc19438bead4d8f"><div class="ttname"><a href="class_database.html#a14e4f2850e1cdd507cc19438bead4d8f">Database::hashPassword</a></div><div class="ttdeci">QString hashPassword(const QString &amp;password, const QString &amp;salt) const</div><div class="ttdoc">Вычисляет SHA-256 хеш пароля с солью.</div><div class="ttdef"><b>Определения</b> Database.cpp:33</div></div>
+<div class="ttc" id="aclass_database_html_a1b32d57371bf81034245fc77ffd45432"><div class="ttname"><a href="class_database.html#a1b32d57371bf81034245fc77ffd45432">Database::getOrCreateChat</a></div><div class="ttdeci">std::optional&lt; int &gt; getOrCreateChat(int userA, int userB) override</div><div class="ttdoc">Находит существующий личный чат или создаёт новый.</div><div class="ttdef"><b>Определения</b> Database.cpp:124</div></div>
+<div class="ttc" id="aclass_database_html_a25acd0ba8ce00ebc6b331568d81e4230"><div class="ttname"><a href="class_database.html#a25acd0ba8ce00ebc6b331568d81e4230">Database::Database</a></div><div class="ttdeci">Database(QObject *parent=nullptr)</div><div class="ttdoc">Создаёт объект доступа к PostgreSQL.</div><div class="ttdef"><b>Определения</b> Database.cpp:11</div></div>
+<div class="ttc" id="aclass_database_html_a294d9cb9aef453fdcfb887853b6c3b34"><div class="ttname"><a href="class_database.html#a294d9cb9aef453fdcfb887853b6c3b34">Database::loginUser</a></div><div class="ttdeci">std::optional&lt; int &gt; loginUser(const QString &amp;username, const QString &amp;password) override</div><div class="ttdoc">Проверяет пароль пользователя и возвращает его идентификатор.</div><div class="ttdef"><b>Определения</b> Database.cpp:65</div></div>
+<div class="ttc" id="aclass_database_html_a3cb77194b0295927baf809c9e2b780c3"><div class="ttname"><a href="class_database.html#a3cb77194b0295927baf809c9e2b780c3">Database::connect</a></div><div class="ttdeci">bool connect(const QString &amp;host, int port, const QString &amp;dbName, const QString &amp;user, const QString &amp;password)</div><div class="ttdoc">Подключается к PostgreSQL с параметрами командной строки.</div><div class="ttdef"><b>Определения</b> Database.cpp:13</div></div>
+<div class="ttc" id="aclass_database_html_a41988d95ecbd1347f1efcb9191e8e2a2"><div class="ttname"><a href="class_database.html#a41988d95ecbd1347f1efcb9191e8e2a2">Database::registerUser</a></div><div class="ttdeci">bool registerUser(const QString &amp;username, const QString &amp;password) override</div><div class="ttdoc">Создаёт пользователя с хешированным паролем и индивидуальной солью.</div><div class="ttdef"><b>Определения</b> Database.cpp:41</div></div>
+<div class="ttc" id="aclass_database_html_a4591fa0e569c3efe160515a9bac27c8c"><div class="ttname"><a href="class_database.html#a4591fa0e569c3efe160515a9bac27c8c">Database::userInChat</a></div><div class="ttdeci">bool userInChat(int userId, int chatId) override</div><div class="ttdoc">Проверяет участие пользователя в чате.</div><div class="ttdef"><b>Определения</b> Database.cpp:228</div></div>
+<div class="ttc" id="aclass_database_html_a7357cbeca05937556f66e2fe2288bdb5"><div class="ttname"><a href="class_database.html#a7357cbeca05937556f66e2fe2288bdb5">Database::m_db</a></div><div class="ttdeci">QSqlDatabase m_db</div><div class="ttdef"><b>Определения</b> Database.h:72</div></div>
+<div class="ttc" id="aclass_database_html_aa7601ac46ec236e392213e40eeed68e5"><div class="ttname"><a href="class_database.html#aa7601ac46ec236e392213e40eeed68e5">Database::saveMessage</a></div><div class="ttdeci">bool saveMessage(int chatId, int senderId, const QString &amp;text) override</div><div class="ttdoc">Сохраняет сообщение, если отправитель состоит в чате.</div><div class="ttdef"><b>Определения</b> Database.cpp:172</div></div>
+<div class="ttc" id="aclass_database_html_abe0990e3e1fb29cafb317c9804b70a10"><div class="ttname"><a href="class_database.html#abe0990e3e1fb29cafb317c9804b70a10">Database::makeSalt</a></div><div class="ttdeci">QString makeSalt() const</div><div class="ttdoc">Создаёт случайную соль для хеширования пароля.</div><div class="ttdef"><b>Определения</b> Database.cpp:29</div></div>
+<div class="ttc" id="aclass_database_html_ac1a2c925eaf634d82ce52be282a73715"><div class="ttname"><a href="class_database.html#ac1a2c925eaf634d82ce52be282a73715">Database::getMessages</a></div><div class="ttdeci">QJsonArray getMessages(int chatId, int afterId) override</div><div class="ttdoc">Загружает сообщения чата, созданные после указанного идентификатора.</div><div class="ttdef"><b>Определения</b> Database.cpp:197</div></div>
+<div class="ttc" id="aclass_database_html_aca6a31132aa2f3983835f48a5019549b"><div class="ttname"><a href="class_database.html#aca6a31132aa2f3983835f48a5019549b">Database::findUserId</a></div><div class="ttdeci">std::optional&lt; int &gt; findUserId(const QString &amp;username) override</div><div class="ttdoc">Ищет идентификатор пользователя по имени.</div><div class="ttdef"><b>Определения</b> Database.cpp:95</div></div>
+<div class="ttc" id="aclass_i_database_html"><div class="ttname"><a href="class_i_database.html">IDatabase</a></div><div class="ttdoc">Интерфейс доступа к данным чата.</div><div class="ttdef"><b>Определения</b> IDatabase.h:15</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_41e1742e44e2de38b3bc91f993fed282.html">server</a></li><li class="navelem"><a href="_database_8h.html">Database.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>
