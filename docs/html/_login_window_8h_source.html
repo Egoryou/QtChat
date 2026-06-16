@@ -1,0 +1,173 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>QtChat: Исходный файл client/LoginWindow.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">QtChat
+   </div>
+   <div id="projectbrief">Клиент-серверный чат на Qt</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_login_window_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">LoginWindow.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_login_window_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;<a class="code" href="_network_client_8h.html">NetworkClient.h</a>&quot;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QWidget&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;memory&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">class </span>QLineEdit;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">class </span>QPushButton;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">class </span>QLabel;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">class </span><a class="code hl_class" href="class_chat_window.html">ChatWindow</a>;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="};">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="class_login_window.html">   20</a></span><span class="keyword">class </span><a class="code hl_function" href="class_login_window.html#a397417fabaf006f95db77960b062d61c">LoginWindow</a> : <span class="keyword">public</span> QWidget {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    Q_OBJECT</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>  <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_login_window.html#a397417fabaf006f95db77960b062d61c">LoginWindow</a>(<span class="keyword">const</span> QString&amp; host, quint16 port, QWidget* parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="class_login_window.html#ad9b427cdcb8cd9e9b3c29fa9eef2fa6f">   31</a></span>    <a class="code hl_function" href="class_login_window.html#ad9b427cdcb8cd9e9b3c29fa9eef2fa6f">~LoginWindow</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  <span class="keyword">private</span> slots:</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_login_window.html#ad8a6ec52a0b638e81751867338a17bf5">onLoginClicked</a>();</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_login_window.html#accf15d436508e6fc12310151f43591a1">onRegisterClicked</a>();</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_login_window.html#ad4929cab8adc9058af7cc29281ae9809">onLoginResult</a>(<span class="keywordtype">bool</span> ok, <span class="keyword">const</span> QString&amp; error);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_login_window.html#aea5f1d8e7eeeca051837488efee712ab">onRegisterResult</a>(<span class="keywordtype">bool</span> ok, <span class="keyword">const</span> QString&amp; error);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_login_window.html#a0c5d40165c23eff808f8def26ea06e94">onNetworkError</a>(<span class="keyword">const</span> QString&amp; error);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>  <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="class_login_window.html#a74d6f784391722043a6ed7f98d46c0ef">   60</a></span>    <a class="code hl_class" href="class_network_client.html">NetworkClient</a> <a class="code hl_variable" href="class_login_window.html#a74d6f784391722043a6ed7f98d46c0ef">m_client</a>;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="class_login_window.html#a681aa0c948c034aa81216d30a4cb1601">   61</a></span>    std::unique_ptr&lt;ChatWindow&gt; <a class="code hl_variable" href="class_login_window.html#a681aa0c948c034aa81216d30a4cb1601">m_chatWindow</a>;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="class_login_window.html#a4755b52e615fe1da7669ef90d9ecdf29">   62</a></span>    QString <a class="code hl_variable" href="class_login_window.html#a4755b52e615fe1da7669ef90d9ecdf29">m_host</a>;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="class_login_window.html#a13360674b343ea8b7c3ab8b67e8d6221">   63</a></span>    quint16 <a class="code hl_variable" href="class_login_window.html#a13360674b343ea8b7c3ab8b67e8d6221">m_port</a>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="class_login_window.html#afa176981e9e649873c8e3434e1313801">   65</a></span>    QLineEdit* <a class="code hl_variable" href="class_login_window.html#afa176981e9e649873c8e3434e1313801">m_usernameEdit</a>;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="class_login_window.html#afe8d62b16ff7605601ce0ea5339be031">   66</a></span>    QLineEdit* <a class="code hl_variable" href="class_login_window.html#afe8d62b16ff7605601ce0ea5339be031">m_passwordEdit</a>;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="class_login_window.html#ab30a6d3b1a5b5ac7fe142f5e33d75092">   67</a></span>    QLineEdit* <a class="code hl_variable" href="class_login_window.html#ab30a6d3b1a5b5ac7fe142f5e33d75092">m_companionEdit</a>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="class_login_window.html#af2a2df0dd97c32d87c3e22d3ee876fe4">   68</a></span>    QLabel* <a class="code hl_variable" href="class_login_window.html#af2a2df0dd97c32d87c3e22d3ee876fe4">m_statusLabel</a>;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="class_login_window.html#ab921237d10829ddbf5a1f7c887145d59">   70</a></span>    QPushButton* <a class="code hl_variable" href="class_login_window.html#ab921237d10829ddbf5a1f7c887145d59">m_loginButton</a>;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="class_login_window.html#ad36ae805ca83b0c6ece6bc894ba350a4">   71</a></span>    QPushButton* <a class="code hl_variable" href="class_login_window.html#ad36ae805ca83b0c6ece6bc894ba350a4">m_registerButton</a>;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>};</div>
+</div>
+<div class="ttc" id="a_network_client_8h_html"><div class="ttname"><a href="_network_client_8h.html">NetworkClient.h</a></div></div>
+<div class="ttc" id="aclass_chat_window_html"><div class="ttname"><a href="class_chat_window.html">ChatWindow</a></div><div class="ttdoc">Главное окно личного чата.</div><div class="ttdef"><b>Определения</b> ChatWindow.h:17</div></div>
+<div class="ttc" id="aclass_login_window_html_a0c5d40165c23eff808f8def26ea06e94"><div class="ttname"><a href="class_login_window.html#a0c5d40165c23eff808f8def26ea06e94">LoginWindow::onNetworkError</a></div><div class="ttdeci">void onNetworkError(const QString &amp;error)</div><div class="ttdoc">Показывает сетевую ошибку в строке состояния окна.</div><div class="ttdef"><b>Определения</b> LoginWindow.cpp:106</div></div>
+<div class="ttc" id="aclass_login_window_html_a13360674b343ea8b7c3ab8b67e8d6221"><div class="ttname"><a href="class_login_window.html#a13360674b343ea8b7c3ab8b67e8d6221">LoginWindow::m_port</a></div><div class="ttdeci">quint16 m_port</div><div class="ttdef"><b>Определения</b> LoginWindow.h:63</div></div>
+<div class="ttc" id="aclass_login_window_html_a397417fabaf006f95db77960b062d61c"><div class="ttname"><a href="class_login_window.html#a397417fabaf006f95db77960b062d61c">LoginWindow::LoginWindow</a></div><div class="ttdeci">LoginWindow(const QString &amp;host, quint16 port, QWidget *parent=nullptr)</div><div class="ttdoc">Создаёт окно входа и начинает подключение к серверу.</div><div class="ttdef"><b>Определения</b> LoginWindow.cpp:13</div></div>
+<div class="ttc" id="aclass_login_window_html_a4755b52e615fe1da7669ef90d9ecdf29"><div class="ttname"><a href="class_login_window.html#a4755b52e615fe1da7669ef90d9ecdf29">LoginWindow::m_host</a></div><div class="ttdeci">QString m_host</div><div class="ttdef"><b>Определения</b> LoginWindow.h:62</div></div>
+<div class="ttc" id="aclass_login_window_html_a681aa0c948c034aa81216d30a4cb1601"><div class="ttname"><a href="class_login_window.html#a681aa0c948c034aa81216d30a4cb1601">LoginWindow::m_chatWindow</a></div><div class="ttdeci">std::unique_ptr&lt; ChatWindow &gt; m_chatWindow</div><div class="ttdef"><b>Определения</b> LoginWindow.h:61</div></div>
+<div class="ttc" id="aclass_login_window_html_a74d6f784391722043a6ed7f98d46c0ef"><div class="ttname"><a href="class_login_window.html#a74d6f784391722043a6ed7f98d46c0ef">LoginWindow::m_client</a></div><div class="ttdeci">NetworkClient m_client</div><div class="ttdef"><b>Определения</b> LoginWindow.h:60</div></div>
+<div class="ttc" id="aclass_login_window_html_ab30a6d3b1a5b5ac7fe142f5e33d75092"><div class="ttname"><a href="class_login_window.html#ab30a6d3b1a5b5ac7fe142f5e33d75092">LoginWindow::m_companionEdit</a></div><div class="ttdeci">QLineEdit * m_companionEdit</div><div class="ttdef"><b>Определения</b> LoginWindow.h:67</div></div>
+<div class="ttc" id="aclass_login_window_html_ab921237d10829ddbf5a1f7c887145d59"><div class="ttname"><a href="class_login_window.html#ab921237d10829ddbf5a1f7c887145d59">LoginWindow::m_loginButton</a></div><div class="ttdeci">QPushButton * m_loginButton</div><div class="ttdef"><b>Определения</b> LoginWindow.h:70</div></div>
+<div class="ttc" id="aclass_login_window_html_accf15d436508e6fc12310151f43591a1"><div class="ttname"><a href="class_login_window.html#accf15d436508e6fc12310151f43591a1">LoginWindow::onRegisterClicked</a></div><div class="ttdeci">void onRegisterClicked()</div><div class="ttdoc">Проверяет поля формы и отправляет запрос регистрации.</div><div class="ttdef"><b>Определения</b> LoginWindow.cpp:71</div></div>
+<div class="ttc" id="aclass_login_window_html_ad36ae805ca83b0c6ece6bc894ba350a4"><div class="ttname"><a href="class_login_window.html#ad36ae805ca83b0c6ece6bc894ba350a4">LoginWindow::m_registerButton</a></div><div class="ttdeci">QPushButton * m_registerButton</div><div class="ttdef"><b>Определения</b> LoginWindow.h:71</div></div>
+<div class="ttc" id="aclass_login_window_html_ad4929cab8adc9058af7cc29281ae9809"><div class="ttname"><a href="class_login_window.html#ad4929cab8adc9058af7cc29281ae9809">LoginWindow::onLoginResult</a></div><div class="ttdeci">void onLoginResult(bool ok, const QString &amp;error)</div><div class="ttdoc">Обрабатывает ответ сервера на запрос входа.</div><div class="ttdef"><b>Определения</b> LoginWindow.cpp:84</div></div>
+<div class="ttc" id="aclass_login_window_html_ad8a6ec52a0b638e81751867338a17bf5"><div class="ttname"><a href="class_login_window.html#ad8a6ec52a0b638e81751867338a17bf5">LoginWindow::onLoginClicked</a></div><div class="ttdeci">void onLoginClicked()</div><div class="ttdoc">Проверяет поля формы и отправляет запрос входа.</div><div class="ttdef"><b>Определения</b> LoginWindow.cpp:56</div></div>
+<div class="ttc" id="aclass_login_window_html_ad9b427cdcb8cd9e9b3c29fa9eef2fa6f"><div class="ttname"><a href="class_login_window.html#ad9b427cdcb8cd9e9b3c29fa9eef2fa6f">LoginWindow::~LoginWindow</a></div><div class="ttdeci">~LoginWindow() override</div></div>
+<div class="ttc" id="aclass_login_window_html_aea5f1d8e7eeeca051837488efee712ab"><div class="ttname"><a href="class_login_window.html#aea5f1d8e7eeeca051837488efee712ab">LoginWindow::onRegisterResult</a></div><div class="ttdeci">void onRegisterResult(bool ok, const QString &amp;error)</div><div class="ttdoc">Обрабатывает ответ сервера на запрос регистрации.</div><div class="ttdef"><b>Определения</b> LoginWindow.cpp:98</div></div>
+<div class="ttc" id="aclass_login_window_html_af2a2df0dd97c32d87c3e22d3ee876fe4"><div class="ttname"><a href="class_login_window.html#af2a2df0dd97c32d87c3e22d3ee876fe4">LoginWindow::m_statusLabel</a></div><div class="ttdeci">QLabel * m_statusLabel</div><div class="ttdef"><b>Определения</b> LoginWindow.h:68</div></div>
+<div class="ttc" id="aclass_login_window_html_afa176981e9e649873c8e3434e1313801"><div class="ttname"><a href="class_login_window.html#afa176981e9e649873c8e3434e1313801">LoginWindow::m_usernameEdit</a></div><div class="ttdeci">QLineEdit * m_usernameEdit</div><div class="ttdef"><b>Определения</b> LoginWindow.h:65</div></div>
+<div class="ttc" id="aclass_login_window_html_afe8d62b16ff7605601ce0ea5339be031"><div class="ttname"><a href="class_login_window.html#afe8d62b16ff7605601ce0ea5339be031">LoginWindow::m_passwordEdit</a></div><div class="ttdeci">QLineEdit * m_passwordEdit</div><div class="ttdef"><b>Определения</b> LoginWindow.h:66</div></div>
+<div class="ttc" id="aclass_network_client_html"><div class="ttname"><a href="class_network_client.html">NetworkClient</a></div><div class="ttdoc">Сетевой клиент для обмена JSON-сообщениями с сервером.</div><div class="ttdef"><b>Определения</b> NetworkClient.h:14</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_db3a54907829b36871118d03417739cd.html">client</a></li><li class="navelem"><a href="_login_window_8h.html">LoginWindow.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>
