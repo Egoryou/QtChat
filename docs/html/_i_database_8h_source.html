@@ -1,0 +1,145 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>QtChat: Исходный файл server/IDatabase.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">QtChat
+   </div>
+   <div id="projectbrief">Клиент-серверный чат на Qt</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_i_database_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">IDatabase.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_i_database_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;QJsonArray&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;QString&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;optional&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span></div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_i_database.html">   15</a></span><span class="keyword">class </span><a class="code hl_class" href="class_i_database.html">IDatabase</a> {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>  <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="class_i_database.html#a6535769342a3ea52b1f95f1cdfe2ff54">   20</a></span>    <span class="keyword">virtual</span> <a class="code hl_function" href="class_i_database.html#a6535769342a3ea52b1f95f1cdfe2ff54">~IDatabase</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="class_i_database.html#a1135b0aad11c01607267a09c26c40adc">   25</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_database.html#a1135b0aad11c01607267a09c26c40adc">registerUser</a>(<span class="keyword">const</span> QString&amp; username, <span class="keyword">const</span> QString&amp; password) = 0;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="class_i_database.html#afcaa6aff91a1201a371271790f85777e">   31</a></span>    <span class="keyword">virtual</span> std::optional&lt;int&gt; <a class="code hl_function" href="class_i_database.html#afcaa6aff91a1201a371271790f85777e">loginUser</a>(<span class="keyword">const</span> QString&amp; username, <span class="keyword">const</span> QString&amp; password) = 0;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="class_i_database.html#a89eaa43cadcfda91ab0e467c78df1c36">   36</a></span>    <span class="keyword">virtual</span> std::optional&lt;int&gt; <a class="code hl_function" href="class_i_database.html#a89eaa43cadcfda91ab0e467c78df1c36">findUserId</a>(<span class="keyword">const</span> QString&amp; username) = 0;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="class_i_database.html#ab30d5258bb2570e3db26e783af32f6fe">   41</a></span>    <span class="keyword">virtual</span> QString <a class="code hl_function" href="class_i_database.html#ab30d5258bb2570e3db26e783af32f6fe">usernameById</a>(<span class="keywordtype">int</span> userId) = 0;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="class_i_database.html#a261713e67502fdeef9adcb67cf1e111c">   46</a></span>    <span class="keyword">virtual</span> std::optional&lt;int&gt; <a class="code hl_function" href="class_i_database.html#a261713e67502fdeef9adcb67cf1e111c">getOrCreateChat</a>(<span class="keywordtype">int</span> userA, <span class="keywordtype">int</span> userB) = 0;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="class_i_database.html#a68f0cd21d411b7bf547662daac23a9f2">   51</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_database.html#a68f0cd21d411b7bf547662daac23a9f2">saveMessage</a>(<span class="keywordtype">int</span> chatId, <span class="keywordtype">int</span> senderId, <span class="keyword">const</span> QString&amp; text) = 0;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="class_i_database.html#aaee07b136312c2a37c10c61dd16d8f25">   56</a></span>    <span class="keyword">virtual</span> QJsonArray <a class="code hl_function" href="class_i_database.html#aaee07b136312c2a37c10c61dd16d8f25">getMessages</a>(<span class="keywordtype">int</span> chatId, <span class="keywordtype">int</span> afterId) = 0;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="class_i_database.html#ad0a85a106c7f5d8ad63df00e360740b4">   61</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_database.html#ad0a85a106c7f5d8ad63df00e360740b4">userInChat</a>(<span class="keywordtype">int</span> userId, <span class="keywordtype">int</span> chatId) = 0;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>};</div>
+</div>
+<div class="ttc" id="aclass_i_database_html"><div class="ttname"><a href="class_i_database.html">IDatabase</a></div><div class="ttdoc">Интерфейс доступа к данным чата.</div><div class="ttdef"><b>Определения</b> IDatabase.h:15</div></div>
+<div class="ttc" id="aclass_i_database_html_a1135b0aad11c01607267a09c26c40adc"><div class="ttname"><a href="class_i_database.html#a1135b0aad11c01607267a09c26c40adc">IDatabase::registerUser</a></div><div class="ttdeci">virtual bool registerUser(const QString &amp;username, const QString &amp;password)=0</div><div class="ttdoc">Регистрирует нового пользователя.</div></div>
+<div class="ttc" id="aclass_i_database_html_a261713e67502fdeef9adcb67cf1e111c"><div class="ttname"><a href="class_i_database.html#a261713e67502fdeef9adcb67cf1e111c">IDatabase::getOrCreateChat</a></div><div class="ttdeci">virtual std::optional&lt; int &gt; getOrCreateChat(int userA, int userB)=0</div><div class="ttdoc">Возвращает существующий личный чат или создаёт новый.</div></div>
+<div class="ttc" id="aclass_i_database_html_a6535769342a3ea52b1f95f1cdfe2ff54"><div class="ttname"><a href="class_i_database.html#a6535769342a3ea52b1f95f1cdfe2ff54">IDatabase::~IDatabase</a></div><div class="ttdeci">virtual ~IDatabase()=default</div><div class="ttdoc">Виртуальный деструктор для корректного удаления реализаций через интерфейс.</div></div>
+<div class="ttc" id="aclass_i_database_html_a68f0cd21d411b7bf547662daac23a9f2"><div class="ttname"><a href="class_i_database.html#a68f0cd21d411b7bf547662daac23a9f2">IDatabase::saveMessage</a></div><div class="ttdeci">virtual bool saveMessage(int chatId, int senderId, const QString &amp;text)=0</div><div class="ttdoc">Сохраняет сообщение в чате.</div></div>
+<div class="ttc" id="aclass_i_database_html_a89eaa43cadcfda91ab0e467c78df1c36"><div class="ttname"><a href="class_i_database.html#a89eaa43cadcfda91ab0e467c78df1c36">IDatabase::findUserId</a></div><div class="ttdeci">virtual std::optional&lt; int &gt; findUserId(const QString &amp;username)=0</div><div class="ttdoc">Ищет пользователя по имени.</div></div>
+<div class="ttc" id="aclass_i_database_html_aaee07b136312c2a37c10c61dd16d8f25"><div class="ttname"><a href="class_i_database.html#aaee07b136312c2a37c10c61dd16d8f25">IDatabase::getMessages</a></div><div class="ttdeci">virtual QJsonArray getMessages(int chatId, int afterId)=0</div><div class="ttdoc">Возвращает сообщения чата с идентификатором больше afterId.</div></div>
+<div class="ttc" id="aclass_i_database_html_ab30d5258bb2570e3db26e783af32f6fe"><div class="ttname"><a href="class_i_database.html#ab30d5258bb2570e3db26e783af32f6fe">IDatabase::usernameById</a></div><div class="ttdeci">virtual QString usernameById(int userId)=0</div><div class="ttdoc">Возвращает имя пользователя по его идентификатору.</div></div>
+<div class="ttc" id="aclass_i_database_html_ad0a85a106c7f5d8ad63df00e360740b4"><div class="ttname"><a href="class_i_database.html#ad0a85a106c7f5d8ad63df00e360740b4">IDatabase::userInChat</a></div><div class="ttdeci">virtual bool userInChat(int userId, int chatId)=0</div><div class="ttdoc">Проверяет, состоит ли пользователь в указанном чате.</div></div>
+<div class="ttc" id="aclass_i_database_html_afcaa6aff91a1201a371271790f85777e"><div class="ttname"><a href="class_i_database.html#afcaa6aff91a1201a371271790f85777e">IDatabase::loginUser</a></div><div class="ttdeci">virtual std::optional&lt; int &gt; loginUser(const QString &amp;username, const QString &amp;password)=0</div><div class="ttdoc">Проверяет логин и пароль пользователя.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_41e1742e44e2de38b3bc91f993fed282.html">server</a></li><li class="navelem"><a href="_i_database_8h.html">IDatabase.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

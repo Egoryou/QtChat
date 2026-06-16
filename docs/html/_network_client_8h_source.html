@@ -1,0 +1,191 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>QtChat: Исходный файл client/NetworkClient.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">QtChat
+   </div>
+   <div id="projectbrief">Клиент-серверный чат на Qt</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_network_client_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">NetworkClient.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_network_client_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;QJsonArray&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;QJsonObject&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QObject&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QTcpSocket&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span></div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="class_network_client.html">   14</a></span><span class="keyword">class </span><a class="code hl_function" href="class_network_client.html#ab390576b14b01321500bcba8ad7834ed">NetworkClient</a> : <span class="keyword">public</span> QObject {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    Q_OBJECT</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>  <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_network_client.html#ab390576b14b01321500bcba8ad7834ed">NetworkClient</a>(QObject* parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_network_client.html#a5ff2605be8106593166e016519d9a0e7">connectToServer</a>(<span class="keyword">const</span> QString&amp; host, quint16 port);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_network_client.html#acf2d5b01ef51d8e3f2e61f1d289d6804">registerUser</a>(<span class="keyword">const</span> QString&amp; username, <span class="keyword">const</span> QString&amp; password);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_network_client.html#aa75f2acd87efab2c0ae524c0f3f883ec">login</a>(<span class="keyword">const</span> QString&amp; username, <span class="keyword">const</span> QString&amp; password);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_network_client.html#a7c37f5807c4388f482f854967d82da5c">openChat</a>(<span class="keyword">const</span> QString&amp; otherUsername);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_network_client.html#a936f941a1eb787d19e07b5d0be190862">sendMessage</a>(<span class="keyword">const</span> QString&amp; text);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_network_client.html#ab609e1e0252ee8d0ef7d7958f999df83">requestMessages</a>();</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_network_client.html#a8d3d31c896c089cd56b78825d978c886">isLoggedIn</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_network_client.html#a593884bea870986038f52e170d68f67e">chatId</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  signals:</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="class_network_client.html#a03ab9c2fefcd2ed42bef65a9718305dc">   68</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_network_client.html#a03ab9c2fefcd2ed42bef65a9718305dc">connected</a>();</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="class_network_client.html#aa8703afe540145221d621588c850a813">   74</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_network_client.html#aa8703afe540145221d621588c850a813">errorOccurred</a>(<span class="keyword">const</span> QString&amp; error);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="class_network_client.html#a0ba7d31b03058fb9d205c67d7057ae47">   79</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_network_client.html#a0ba7d31b03058fb9d205c67d7057ae47">registerResult</a>(<span class="keywordtype">bool</span> ok, <span class="keyword">const</span> QString&amp; error);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno"><a class="line" href="class_network_client.html#aa850197c82654257733b18d428ca479d">   84</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_network_client.html#aa850197c82654257733b18d428ca479d">loginResult</a>(<span class="keywordtype">bool</span> ok, <span class="keyword">const</span> QString&amp; error);</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno"><a class="line" href="class_network_client.html#ae5ffd494846addbc164fcb7af6b1a71b">   89</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_network_client.html#ae5ffd494846addbc164fcb7af6b1a71b">chatOpened</a>(<span class="keywordtype">bool</span> ok, <span class="keyword">const</span> QString&amp; error);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="class_network_client.html#acfa4e66b0f03dac0716acfbf73f22e45">   94</a></span>    <span class="keywordtype">void</span> <a class="code hl_signal" href="class_network_client.html#acfa4e66b0f03dac0716acfbf73f22e45">messagesReceived</a>(<span class="keyword">const</span> QJsonArray&amp; messages);</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span> </div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>  <span class="keyword">private</span> slots:</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_network_client.html#a47f8714056cc9bca81f615d6f0bb8493">onReadyRead</a>();</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    <span class="keywordtype">void</span> <a class="code hl_slot" href="class_network_client.html#a939aaeef09abba926672fdc22a67a81f">onSocketError</a>(QAbstractSocket::SocketError error);</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span> </div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>  <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="class_network_client.html#ab10b065343893a83f02a6389a7dfae68">  108</a></span>    QTcpSocket <a class="code hl_variable" href="class_network_client.html#ab10b065343893a83f02a6389a7dfae68">m_socket</a>;</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="class_network_client.html#a1037d73ff9154e5004c9a0b8261ce357">  109</a></span>    QByteArray <a class="code hl_variable" href="class_network_client.html#a1037d73ff9154e5004c9a0b8261ce357">m_buffer</a>;</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span> </div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno"><a class="line" href="class_network_client.html#a2b458c922b4320781854e4035abef60c">  111</a></span>    QString <a class="code hl_variable" href="class_network_client.html#a2b458c922b4320781854e4035abef60c">m_token</a>;</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno"><a class="line" href="class_network_client.html#a659b95daa88e52ba66401c772a217d24">  112</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_network_client.html#a659b95daa88e52ba66401c772a217d24">m_chatId</a> = -1;</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno"><a class="line" href="class_network_client.html#ae99211ff0efc707a36a9f619a1766131">  113</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_network_client.html#ae99211ff0efc707a36a9f619a1766131">m_lastMessageId</a> = 0;</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span></div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_network_client.html#a5a5b3fc1bbecc6fcb7ba93e78dae9295">sendJson</a>(<span class="keyword">const</span> QJsonObject&amp; obj);</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span></div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_network_client.html#a3038bcf8f441b833420dd4fb7bbcc708">processLine</a>(<span class="keyword">const</span> QByteArray&amp; line);</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>};</div>
+</div>
+<div class="ttc" id="aclass_network_client_html_a03ab9c2fefcd2ed42bef65a9718305dc"><div class="ttname"><a href="class_network_client.html#a03ab9c2fefcd2ed42bef65a9718305dc">NetworkClient::connected</a></div><div class="ttdeci">void connected()</div><div class="ttdoc">Испускается после успешного TCP-подключения к серверу.</div></div>
+<div class="ttc" id="aclass_network_client_html_a0ba7d31b03058fb9d205c67d7057ae47"><div class="ttname"><a href="class_network_client.html#a0ba7d31b03058fb9d205c67d7057ae47">NetworkClient::registerResult</a></div><div class="ttdeci">void registerResult(bool ok, const QString &amp;error)</div><div class="ttdoc">Сообщает результат регистрации пользователя.</div></div>
+<div class="ttc" id="aclass_network_client_html_a1037d73ff9154e5004c9a0b8261ce357"><div class="ttname"><a href="class_network_client.html#a1037d73ff9154e5004c9a0b8261ce357">NetworkClient::m_buffer</a></div><div class="ttdeci">QByteArray m_buffer</div><div class="ttdef"><b>Определения</b> NetworkClient.h:109</div></div>
+<div class="ttc" id="aclass_network_client_html_a2b458c922b4320781854e4035abef60c"><div class="ttname"><a href="class_network_client.html#a2b458c922b4320781854e4035abef60c">NetworkClient::m_token</a></div><div class="ttdeci">QString m_token</div><div class="ttdef"><b>Определения</b> NetworkClient.h:111</div></div>
+<div class="ttc" id="aclass_network_client_html_a3038bcf8f441b833420dd4fb7bbcc708"><div class="ttname"><a href="class_network_client.html#a3038bcf8f441b833420dd4fb7bbcc708">NetworkClient::processLine</a></div><div class="ttdeci">void processLine(const QByteArray &amp;line)</div><div class="ttdoc">Обрабатывает одну строку JSON, полученную от сервера.</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:78</div></div>
+<div class="ttc" id="aclass_network_client_html_a47f8714056cc9bca81f615d6f0bb8493"><div class="ttname"><a href="class_network_client.html#a47f8714056cc9bca81f615d6f0bb8493">NetworkClient::onReadyRead</a></div><div class="ttdeci">void onReadyRead()</div><div class="ttdoc">Читает накопленные строки JSON из TCP-сокета.</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:64</div></div>
+<div class="ttc" id="aclass_network_client_html_a593884bea870986038f52e170d68f67e"><div class="ttname"><a href="class_network_client.html#a593884bea870986038f52e170d68f67e">NetworkClient::chatId</a></div><div class="ttdeci">int chatId() const</div><div class="ttdoc">Возвращает идентификатор текущего открытого чата.</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:53</div></div>
+<div class="ttc" id="aclass_network_client_html_a5a5b3fc1bbecc6fcb7ba93e78dae9295"><div class="ttname"><a href="class_network_client.html#a5a5b3fc1bbecc6fcb7ba93e78dae9295">NetworkClient::sendJson</a></div><div class="ttdeci">void sendJson(const QJsonObject &amp;obj)</div><div class="ttdoc">Отправляет JSON-объект серверу в построчном формате.</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:57</div></div>
+<div class="ttc" id="aclass_network_client_html_a5ff2605be8106593166e016519d9a0e7"><div class="ttname"><a href="class_network_client.html#a5ff2605be8106593166e016519d9a0e7">NetworkClient::connectToServer</a></div><div class="ttdeci">void connectToServer(const QString &amp;host, quint16 port)</div><div class="ttdoc">Подключается к серверу чата.</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:12</div></div>
+<div class="ttc" id="aclass_network_client_html_a659b95daa88e52ba66401c772a217d24"><div class="ttname"><a href="class_network_client.html#a659b95daa88e52ba66401c772a217d24">NetworkClient::m_chatId</a></div><div class="ttdeci">int m_chatId</div><div class="ttdef"><b>Определения</b> NetworkClient.h:112</div></div>
+<div class="ttc" id="aclass_network_client_html_a7c37f5807c4388f482f854967d82da5c"><div class="ttname"><a href="class_network_client.html#a7c37f5807c4388f482f854967d82da5c">NetworkClient::openChat</a></div><div class="ttdeci">void openChat(const QString &amp;otherUsername)</div><div class="ttdoc">Открывает личный чат с указанным пользователем.</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:24</div></div>
+<div class="ttc" id="aclass_network_client_html_a8d3d31c896c089cd56b78825d978c886"><div class="ttname"><a href="class_network_client.html#a8d3d31c896c089cd56b78825d978c886">NetworkClient::isLoggedIn</a></div><div class="ttdeci">bool isLoggedIn() const</div><div class="ttdoc">Проверяет, получен ли токен авторизации.</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:49</div></div>
+<div class="ttc" id="aclass_network_client_html_a936f941a1eb787d19e07b5d0be190862"><div class="ttname"><a href="class_network_client.html#a936f941a1eb787d19e07b5d0be190862">NetworkClient::sendMessage</a></div><div class="ttdeci">void sendMessage(const QString &amp;text)</div><div class="ttdoc">Отправляет сообщение в текущий чат.</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:28</div></div>
+<div class="ttc" id="aclass_network_client_html_a939aaeef09abba926672fdc22a67a81f"><div class="ttname"><a href="class_network_client.html#a939aaeef09abba926672fdc22a67a81f">NetworkClient::onSocketError</a></div><div class="ttdeci">void onSocketError(QAbstractSocket::SocketError error)</div><div class="ttdoc">Преобразует ошибку сокета в сигнал errorOccurred().</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:130</div></div>
+<div class="ttc" id="aclass_network_client_html_aa75f2acd87efab2c0ae524c0f3f883ec"><div class="ttname"><a href="class_network_client.html#aa75f2acd87efab2c0ae524c0f3f883ec">NetworkClient::login</a></div><div class="ttdeci">void login(const QString &amp;username, const QString &amp;password)</div><div class="ttdoc">Отправляет запрос входа.</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:20</div></div>
+<div class="ttc" id="aclass_network_client_html_aa850197c82654257733b18d428ca479d"><div class="ttname"><a href="class_network_client.html#aa850197c82654257733b18d428ca479d">NetworkClient::loginResult</a></div><div class="ttdeci">void loginResult(bool ok, const QString &amp;error)</div><div class="ttdoc">Сообщает результат входа пользователя.</div></div>
+<div class="ttc" id="aclass_network_client_html_aa8703afe540145221d621588c850a813"><div class="ttname"><a href="class_network_client.html#aa8703afe540145221d621588c850a813">NetworkClient::errorOccurred</a></div><div class="ttdeci">void errorOccurred(const QString &amp;error)</div><div class="ttdoc">Сообщает об ошибке сети или некорректном ответе сервера.</div></div>
+<div class="ttc" id="aclass_network_client_html_ab10b065343893a83f02a6389a7dfae68"><div class="ttname"><a href="class_network_client.html#ab10b065343893a83f02a6389a7dfae68">NetworkClient::m_socket</a></div><div class="ttdeci">QTcpSocket m_socket</div><div class="ttdef"><b>Определения</b> NetworkClient.h:108</div></div>
+<div class="ttc" id="aclass_network_client_html_ab390576b14b01321500bcba8ad7834ed"><div class="ttname"><a href="class_network_client.html#ab390576b14b01321500bcba8ad7834ed">NetworkClient::NetworkClient</a></div><div class="ttdeci">NetworkClient(QObject *parent=nullptr)</div><div class="ttdoc">Создаёт сетевой клиент и подключает обработчики сигналов сокета.</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:6</div></div>
+<div class="ttc" id="aclass_network_client_html_ab609e1e0252ee8d0ef7d7958f999df83"><div class="ttname"><a href="class_network_client.html#ab609e1e0252ee8d0ef7d7958f999df83">NetworkClient::requestMessages</a></div><div class="ttdeci">void requestMessages()</div><div class="ttdoc">Запрашивает новые сообщения текущего чата.</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:38</div></div>
+<div class="ttc" id="aclass_network_client_html_acf2d5b01ef51d8e3f2e61f1d289d6804"><div class="ttname"><a href="class_network_client.html#acf2d5b01ef51d8e3f2e61f1d289d6804">NetworkClient::registerUser</a></div><div class="ttdeci">void registerUser(const QString &amp;username, const QString &amp;password)</div><div class="ttdoc">Отправляет запрос регистрации.</div><div class="ttdef"><b>Определения</b> NetworkClient.cpp:16</div></div>
+<div class="ttc" id="aclass_network_client_html_acfa4e66b0f03dac0716acfbf73f22e45"><div class="ttname"><a href="class_network_client.html#acfa4e66b0f03dac0716acfbf73f22e45">NetworkClient::messagesReceived</a></div><div class="ttdeci">void messagesReceived(const QJsonArray &amp;messages)</div><div class="ttdoc">Передаёт новые сообщения, полученные от сервера.</div></div>
+<div class="ttc" id="aclass_network_client_html_ae5ffd494846addbc164fcb7af6b1a71b"><div class="ttname"><a href="class_network_client.html#ae5ffd494846addbc164fcb7af6b1a71b">NetworkClient::chatOpened</a></div><div class="ttdeci">void chatOpened(bool ok, const QString &amp;error)</div><div class="ttdoc">Сообщает результат открытия личного чата.</div></div>
+<div class="ttc" id="aclass_network_client_html_ae99211ff0efc707a36a9f619a1766131"><div class="ttname"><a href="class_network_client.html#ae99211ff0efc707a36a9f619a1766131">NetworkClient::m_lastMessageId</a></div><div class="ttdeci">int m_lastMessageId</div><div class="ttdef"><b>Определения</b> NetworkClient.h:113</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_db3a54907829b36871118d03417739cd.html">client</a></li><li class="navelem"><a href="_network_client_8h.html">NetworkClient.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>
